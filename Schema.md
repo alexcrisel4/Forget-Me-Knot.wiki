@@ -62,7 +62,6 @@
   </tr>
   <tr>
     <td class="tg-yw4l">id</td>
-
      <td class="tg-yw4l">integer</td>
     <td class="tg-yw4l">not_null, primary_key</td>
   </tr> <tr>
