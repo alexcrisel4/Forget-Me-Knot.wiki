@@ -14,6 +14,8 @@
                  id: 2, 
                  body: "Check the mail", 
                  authorId: 1,
+                 reminder: true, 
+                 label: false
                     }
                  }
 }
