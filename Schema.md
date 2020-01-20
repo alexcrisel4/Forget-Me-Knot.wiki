@@ -89,7 +89,7 @@
     <td class="tg-yw4l">boolean</td>
     <td class="tg-yw4l">default false</td>
   </tr>
- 
+ * author_id references users
 <table/>
 
 ## Reminders
@@ -115,6 +115,7 @@
     <td class="tg-yw4l">date</td>
     <td class="tg-yw4l">not_null</td>
   </tr>
+<table/>
 
 ## Labels
 
@@ -140,11 +141,8 @@
     <td class="tg-yw4l">not_null</td>
   </tr>
 
-  
-
-
  
 <table/>
 
-* author_id references users
+
 
