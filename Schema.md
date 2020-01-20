@@ -68,13 +68,52 @@
   <tr>
     <td class="tg-yw4l">author_id</td>
     <td class="tg-yw4l">integer</td>
-    <td class="tg-yw4l">not_null, indexed, unique</td>
+    <td class="tg-yw4l">not_null</td>
   </tr>
  <tr>
     <td class="tg-yw4l">body</td>
     <td class="tg-yw4l">text</td>
     <td class="tg-yw4l">not_null</td>
   </tr>
+<tr>
+    <td class="tg-yw4l">reminder</td>
+    <td class="tg-yw4l">boolean</td>
+    <td class="tg-yw4l">default false</td>
+  </tr>
+<tr>
+    <td class="tg-yw4l">title</td>
+    <td class="tg-yw4l">string</td>
+    <td class="tg-yw4l"></td>
+  </tr>
+ 
+<table/>
+
+## Reminders
+
+<table class="tg">
+  <tr>
+    <th class="tg-yw4l"><b>Column Name</b></th>
+    <th class="tg-yw4l"><b>Datatype</b></th>
+    <th class="tg-yw4l"><b>Details</b></th>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">id</td>
+    <td class="tg-yw4l">integer</td>
+    <td class="tg-yw4l">not_null, primary_key</td>
+  </tr>
+ <tr>
+    <td class="tg-yw4l">note_id</td>
+    <td class="tg-yw4l">integer</td>
+    <td class="tg-yw4l">not_null, foreign_key</td>
+  </tr>
+ <tr>
+    <td class="tg-yw4l">time</td>
+    <td class="tg-yw4l">date</td>
+    <td class="tg-yw4l">not_null</td>
+  </tr>
+  
+
+
  
 <table/>
 
