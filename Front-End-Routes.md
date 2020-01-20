@@ -22,3 +22,11 @@ The following will render as the main component
    * noteshow
 * /notes/noteId/edit
    * noteForm
+
+* /reminders
+   * notesForm 
+   * notesIndex 
+      *notesIndexItems 
+
+
+
