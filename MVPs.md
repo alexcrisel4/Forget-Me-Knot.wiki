@@ -1,6 +1,7 @@
 # MVP LIST
 <p>Forget-Me-Knot is a clone of Google Keep and is a way to keep track of notes and reminders to help stay organized. <p/>
-## 1. Hosting on Heroku 
+
+## 1. Hosting on Heroku (0.5 days) 
 
 ## 2. New account creation, login, and guest/demo login (2 days, 22 Jan)
 * Users can sign up, sign in, log out
